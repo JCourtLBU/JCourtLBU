@@ -23,46 +23,9 @@ I'm particularly interested in **cybersecurity, security monitoring, digital for
 
 A personal cybersecurity project built in Python to analyse authentication logs and identify suspicious login activity.
 
-- Detects brute-force attacks using time-based thresholds
-- Detects password-spraying attacks across multiple accounts
-- Assigns HIGH and CRITICAL severity levels
-- Handles malformed log entries
-- Calculates login failure rates
-- Generates timestamped security reports
-- Tested using multiple synthetic datasets
-
 **Technologies:** Python, log analysis, datetime, dictionaries, lists, sets
 
 [View Project](https://github.com/JCourtLBU/python-security-logs-analyser)
-
-## 🚀 Programming Projects
-
-### Computer Science NEA — Smackdown Shenanigans
-
-My A-Level Computer Science Non-Exam Assessment project: a 2D platform-based PvP fighting game inspired by the Street Fighter series.
-
-The project included:
-
-- Player movement and combat mechanics
-- Health systems
-- Login and authentication system
-- SQL database integration
-- Main menu and leaderboard system
-- Top-five player leaderboard
-- Object-Oriented Programming principles
-
-**Language:** Python
-
-
-### F1 Championship Simulator
-
-A Python-based Formula 1 championship simulator developed as part of my first-year Fundamentals of Programming module at university.
-
-The project simulates an F1 season, including race results, championship points and driver standings.
-
-**Language:** Python
-
-[View Project](https://github.com/JCourtLBU/UNI-f1-season-sim/tree/main)
 
 ## 📚 Currently Learning
 
